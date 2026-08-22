@@ -1,0 +1,8 @@
+{
+  "name": "HOOPIA - Gestió de Bàsquet",
+  "description": "Landing page oficial de HOOPIA per a la captació dels 2 clubs pilot de bàsquet de la temporada 2026/27.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
